@@ -1,49 +1,42 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=40&pause=1000&color=4DA6FF&center=true&vCenter=true&width=800&height=100&lines=Hello+everyone,+I'm+Payal;AI+Engineer" alt="Typing Animation" />
-</div>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Payal Dhumal, Information Technology student and AI Engineering Intern, beside an animated chalk portrait">
+</p>
 
-<br>
+I'm Payal Dhumal, an Information Technology student working with machine learning, deep learning, computer vision and natural language processing.
 
-<img src="https://images.weserv.nl/?url=github.com/Payal-Dhumal.png&mask=circle" align="left" width="180" hspace="20" alt="Profile Picture" />
+[LinkedIn](https://www.linkedin.com/in/payal-dhumal-22ab413a1) | [Email](mailto:payaldhumal94@gmail.com)
 
-I am an **AI Engineer** based in *Pune, India*. 🐈‍⬛<br>
-A builder focused on **Machine Learning**, **Generative AI**, and engineering scalable predictive architectures. 📊<br>
-I strongly believe that *"Machines learn from the past, but engineers build the future."* 🚀
+## Internship and project
 
-<br>
+<img src="./assets/pipeline.svg" width="100%" alt="Pipeline: organize datasets, train YOLO models, fine-tune NuExtract, structured extraction">
 
-<a href="https://www.linkedin.com/in/payal-dhumal-22ab413a1">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&height=40" height="40" />
-</a>
-<a href="https://github.com/Payal-Dhumal">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&height=40" height="40" />
-</a>
-<a href="mailto:payaldhumal94@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&height=40" height="40" />
-</a>
+**AI Engineering Intern: Engineering Drawing Image Digitalization**
 
-<br><br><br>
+- Organized datasets for engineering drawing images
+- Trained YOLO models
+- Fine-tuned NuExtract for structured extraction
 
-<br>
+## Tech stack
 
-<div align="right">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="150" />
-</div>
+<img src="./assets/stack.svg" width="100%" alt="Tech stack drawn as an animated neural network">
 
-### 🚀 What I'm Working On & Learning
+| Area | Tools |
+| --- | --- |
+| Languages and databases | Python, SQL, MySQL |
+| Data | Pandas, NumPy |
+| Machine and deep learning | Scikit-learn, TensorFlow, Keras, YOLOv8 |
+| APIs | FastAPI, Groq API |
 
-- 🧠 **Intelligent Systems**
-- 💬 **Generative AI & LLMs**
-- 👁️ **Computer Vision**
-- ⚙️ **End-to-End Deployment**
+## Domains and methods
 
-<br><br>
+<img src="./assets/field-guide.svg" width="100%" alt="Animated field guide to ANN, CNN, RNN, LSTM, GRU, Transformers, Self-Attention and Transfer Learning">
 
-### 📊 Some stats
+- **Domains:** Machine Learning, Deep Learning, Computer Vision, NLP
+- **Deep learning:** ANN, CNN, RNN, LSTM, GRU, Transformers, Self-Attention, Transfer Learning
+- **Methods and practice:** Prompt Engineering, Data Annotation, Feature Engineering, Model Evaluation, EDA, Data Visualization, Documentation
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Payal-Dhumal&theme=radical&hide_border=true" width="48%" />
-</div>
+## Tools
 
-<br>
+<img src="./assets/tools.svg" width="100%" alt="Tools: Labelbox, Cursor, Claude Code, Antigravity">
 
+Labelbox, Cursor, Claude Code, Antigravity
